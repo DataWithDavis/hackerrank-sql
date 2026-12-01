@@ -24,6 +24,12 @@ I practise SQL daily as part of my preparation for Data Analyst roles.
 | 14 | Weather Observation Station 17 | Aggregation | Easy | [SQL](aggregation/weather-observation-station-17.sql) |
 | 15 | Weather Observation Station 18 | Aggregation | Medium | [SQL](aggregation/weather-observation-station-18.sql) |
 | 16 | Weather Observation Station 19 | Aggregation | Medium | [SQL](aggregation/weather-observation-station-19.sql) |
+| 17 | Weather Observation Station 20 | Aggregation | Medium | [SQL](aggregation/weather-observation-station-20.sql) |
+| 18 | Type of Triangle | Advanced Select | Easy | [SQL](advanced-select/type-of-triangle.sql) |
+| 19 | The PADS | Advanced Select | Medium | [SQL](advanced-select/the-pads.sql) |
+| 20 | Occupations | Advanced Select | Medium | [SQL](advanced-select/occupations.sql) |
+| 21 | Binary Tree Nodes | Advanced Select | Medium | [SQL](advanced-select/binary-tree-nodes.sql) |
+| 22 | New Companies | Advanced Select | Medium | [SQL](advanced-select/new-companies.sql) |
 
 ## Structure
 
