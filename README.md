@@ -34,6 +34,10 @@ I practise SQL daily as part of my preparation for Data Analyst roles.
 | 24 | African Cities | Basic Join | Easy | [SQL](basic-join/african-cities.sql) |
 | 25 | Average Population of Each Continent | Basic Join | Easy | [SQL](basic-join/average-population-of-each-continent.sql) |
 | 26 | Top Competitors | Basic Join | Medium | [SQL](basic-join/top-competitors.sql) |
+| 27 | Ollivander's Inventory | Basic Join | Medium | [SQL](basic-join/ollivanders-inventory.sql) |
+| 28 | Challenges | Basic Join | Medium | [SQL](basic-join/challenges.sql) |
+| 29 | Contest Leaderboard | Basic Join | Medium | [SQL](basic-join/contest-leaderboard.sql) |
+| 30 | Interviews | Advanced Join | Hard | [SQL](advanced-join/interviews.sql) |
 
 ## Structure
 
