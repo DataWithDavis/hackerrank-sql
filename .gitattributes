@@ -1,0 +1,2 @@
+# GitHub hides SQL from the language bar by default. This line makes it show up.
+*.sql linguist-detectable=true
